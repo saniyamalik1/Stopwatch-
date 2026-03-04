@@ -1,0 +1,42 @@
+body{
+    font-family: 'Lato', sans-serif;
+    background-color: black;
+}
+.Container{
+    text-align: centre;
+    margin-left: 27%;
+    width:440px;
+    border:2px solid white;
+    padding: 22px;
+   /* margin-top: -3%;*/
+}
+h1{
+    color:white;
+    text-align: center;
+    font-size: 35px;
+}
+
+.num{
+    display: flex;
+    color: white;
+    margin-left: 10%;
+}
+h2
+{
+    font-size: 60px;
+}
+button{
+    width:120px;
+    height:35px;
+    background-color: rgb(231,6,6);
+    color:white;
+    font-size:24px;
+    border:none;
+    outline: none;
+    border-radius: 2px;
+    margin-left: 8px;
+    cursor:pointer;
+}
+button:hover{
+    border:2px solid white;
+}
